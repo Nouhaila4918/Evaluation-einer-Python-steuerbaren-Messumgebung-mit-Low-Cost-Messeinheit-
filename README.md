@@ -33,3 +33,5 @@ Im Fokus stehen:
 libraries/
 results/
 tests/
+notebooks/
+
