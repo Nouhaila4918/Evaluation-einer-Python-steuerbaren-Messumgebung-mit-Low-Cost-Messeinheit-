@@ -2,7 +2,7 @@
 
 ## Projektbeschreibung
 
-Dieses Repository gehört zur Ausarbeitung **„Evaluation Python-steuerbare Messumgebung mit Low-Cost-Messeinheit“**.
+Dieses Repository gehört zur Ausarbeitung **„Evaluation einer Python-steuerbaren Messumgebung mit Low-Cost-Messeinheit“**.
 
 Ziel des Projekts ist der Aufbau und die Bewertung einer Python-gesteuerten Messumgebung für digitale und analoge Hardwaretests mit kostengünstiger Messhardware.
 
