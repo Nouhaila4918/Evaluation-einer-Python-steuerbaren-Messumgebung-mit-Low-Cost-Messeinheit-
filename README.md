@@ -1,4 +1,4 @@
-# Evaluation Python-steuerbare Messumgebung mit Low-Cost-Messeinheit
+# Evaluation einer Python-steuerbaren Messumgebung mit Low-Cost-Messeinheit
 
 ## Projektbeschreibung
 
