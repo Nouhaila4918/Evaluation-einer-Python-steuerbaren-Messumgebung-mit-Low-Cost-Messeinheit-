@@ -1,0 +1,35 @@
+# Python-steuerbare Messumgebung mit Low-Cost-Messeinheit
+
+## Projektbeschreibung
+
+Dieses Repository gehört zur Ausarbeitung **„Evaluation Python-steuerbare Messumgebung mit Low-Cost-Messeinheit“**.
+
+Ziel des Projekts ist der Aufbau und die Bewertung einer Python-gesteuerten Messumgebung für digitale und analoge Hardwaretests mit kostengünstiger Messhardware.
+
+Die Messumgebung kombiniert:
+
+- **ESP32-C3** als steuerbare Hardwarekomponente
+- **Digilent Digital Discovery** für digitale Mess- und Testaufgaben
+- **Analog Discovery 3** mit **Impedance Analyzer Adapter** für analoge Messungen
+- **Python** zur Hardwareansteuerung
+- **Robot Framework** zur Automatisierung und Dokumentation von Testabläufen
+
+## Ziel des Projekts
+
+Im Fokus stehen:
+
+- softwaregesteuerte Signalerzeugung
+- digitale Validierung mit **SPI-Loopback**
+- Messung von **PWM-Signalen**
+- Impedanzanalyse von:
+  - Widerstand
+  - Kondensator
+  - RC-Reihenschaltung
+- automatisierte Hardwaretests mit **Robot Framework**
+
+## Projektstruktur
+
+```text
+libraries/
+results/
+tests/
