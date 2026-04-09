@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.13.3 on win32)" generated="2026-03-16T13:16:33.928772" rpa="false" schemaversion="5">
+<suite id="s1" name="Hardware Validation" source="C:\Users\nouha\WaveForms-SDK-Getting-Started-PY\Hardware_Test_Automation\tests\hardware_validation.robot">
+<kw name="Hardware Verbindung Aufbauen" owner="MyHardware" type="SETUP">
+<arg>port=COM11</arg>
+<doc>Initialisiert Hardware.</doc>
+<status status="PASS" start="2026-03-16T13:16:34.073492" elapsed="1.403751"/>
+</kw>
+<test id="s1-t1" name="SPI Loopback Kommunikation Verifizieren" line="8">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T13:16:35.480903" level="INFO">${test_byte} = 165</msg>
+<var>${test_byte}</var>
+<arg>165</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.479608" elapsed="0.001410"/>
+</kw>
+<kw name="Spi Loopback Test Durchfuehren" owner="MyHardware">
+<msg time="2026-03-16T13:16:35.501007" level="INFO">${ergebnis} = 165</msg>
+<var>${ergebnis}</var>
+<arg>${test_byte}</arg>
+<doc>SPI Test Keyword.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.481880" elapsed="0.019188"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\nGesendet: ${test_byte} | Empfangen: ${ergebnis}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.501631" elapsed="0.000773"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-03-16T13:16:35.503269" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${ergebnis}</arg>
+<arg>${test_byte}</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.502818" elapsed="0.000552"/>
+</kw>
+<doc>Prüft SPI Loopback.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.477786" elapsed="0.025912"/>
+</test>
+<test id="s1-t2" name="PWM Signal Ausgang Pruefen" line="15">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-03-16T13:16:35.505726" level="INFO">${ziel_duty} = 70</msg>
+<var>${ziel_duty}</var>
+<arg>70</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.505308" elapsed="0.000452"/>
+</kw>
+<kw name="Pwm Signal Validieren" owner="MyHardware">
+<msg time="2026-03-16T13:16:35.607962" level="INFO">${messwert} = 70.0</msg>
+<var>${messwert}</var>
+<arg>duty_cycle=${ziel_duty}</arg>
+<doc>PWM Test Keyword.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.506072" elapsed="0.101987"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\nSoll-Duty: ${ziel_duty}% | Ist-Messung: ${messwert}%</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.609191" elapsed="0.001919"/>
+</kw>
+<kw name="Should Be Equal As Numbers" owner="BuiltIn">
+<msg time="2026-03-16T13:16:35.612841" level="INFO">Argument types are:
+&lt;class 'float'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${messwert}</arg>
+<arg>${ziel_duty}</arg>
+<doc>Fails if objects are unequal after converting them to real numbers.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.611800" elapsed="0.001257"/>
+</kw>
+<doc>Überprüft PWM am ESP32.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.504698" elapsed="0.109059"/>
+</test>
+<kw name="Hardware Trennen" owner="MyHardware" type="TEARDOWN">
+<doc>Schließt Verbindungen.</doc>
+<status status="PASS" start="2026-03-16T13:16:35.616309" elapsed="0.010522"/>
+</kw>
+<doc>Automatisierte Hardware-Validierung.</doc>
+<status status="PASS" start="2026-03-16T13:16:33.934086" elapsed="1.692905"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Hardware Validation" id="s1" pass="2" fail="0" skip="0">Hardware Validation</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
