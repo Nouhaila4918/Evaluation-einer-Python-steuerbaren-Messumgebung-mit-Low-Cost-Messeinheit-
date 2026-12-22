@@ -34,3 +34,10 @@ libraries/
 results/
 tests/
 notebooks/
+
+## Systemübersicht
+
+Schematische Darstellung der Python-steuerbaren Messumgebung zur automatisierten Durchführung von Hardwaretests mit ESP32-C3, Digilent-Messgeräten und Robot Framework.
+
+![Automatisierte Hardwaretests](Hardware-Testautomatisierung.png)
+
