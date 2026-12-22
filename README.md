@@ -28,11 +28,13 @@ Im Fokus stehen:
 - automatisierte Hardwaretests mit **Robot Framework**
 
 
+
 ## Systemübersicht
 
 Schematische Darstellung der Python-steuerbaren Messumgebung zur automatisierten Durchführung von Hardwaretests mit ESP32-C3, Digilent-Messgeräten und Robot Framework.
 
-![Automatisierte Hardwaretests](Hardware-Testautomatisierung.png)
+![Automatisierte Hardwaretests](Automatisierte%20Hardwaretests%20mit%20Python.png)
+
 
 
 ## Projektstruktur
