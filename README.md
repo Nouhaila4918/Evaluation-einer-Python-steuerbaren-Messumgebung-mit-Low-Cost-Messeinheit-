@@ -37,13 +37,15 @@ Schematische Darstellung der Python-steuerbaren Messumgebung zur automatisierten
 
 
 
+
 ## Projektstruktur
 
-```text
-libraries/
-results/
-tests/
-notebooks/
+- `libraries/` – Python-Bibliotheken zur Hardwareansteuerung
+- `results/` – Mess- und Testergebnisse
+- `tests/` – Automatisierte Hardwaretests
+- `images/` – Projektbilder
+- `*.ipynb` – Jupyter Notebooks zur Durchführung und Auswertung der Messungen
+
 
 
 
